@@ -593,7 +593,7 @@
                 
                 
                 
-                C1075.8064516129032,524.9536178107606 1091.9354838709678,516.6048237476809 1100.0,516.6048237476809
+                C1075.8064516129032,524.9536178107606 1091.9354838709678,508.2560296846011 1100.0,508.2560296846011
             "
     />
     
@@ -867,7 +867,7 @@
                 
                 
                 
-                C1011.2903225806451,383.02411873840447 1027.4193548387098,349.6289424860854 1035.483870967742,349.6289424860854
+                C1011.2903225806451,383.02411873840447 1027.4193548387098,341.2801484230056 1035.483870967742,341.2801484230056
             
             
             
@@ -876,7 +876,7 @@
                 
                 
                 
-                C1043.5483870967741,349.6289424860854 1059.6774193548388,491.5584415584416 1067.741935483871,491.5584415584416
+                C1043.5483870967741,341.2801484230056 1059.6774193548388,491.5584415584416 1067.741935483871,491.5584415584416
             
             
             
@@ -1111,7 +1111,7 @@
         
         
         
-        <circle cx="1100.0" cy="516.6048237476809" r="5" fill="#2f80ed" opacity="0">
+        <circle cx="1100.0" cy="508.2560296846011" r="5" fill="#2f80ed" opacity="0">
             <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="1.453125s" fill="freeze" />
         </circle>
     
@@ -1324,7 +1324,7 @@
         
         
         
-        <circle cx="1035.483870967742" cy="349.6289424860854" r="5" fill="#4c71f2" opacity="0">
+        <circle cx="1035.483870967742" cy="341.2801484230056" r="5" fill="#4c71f2" opacity="0">
             <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="1.359375s" fill="freeze" />
         </circle>
     
@@ -1349,7 +1349,7 @@
             <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0s" fill="freeze" />
             <rect x="130" y="115" width="233" height="30" rx="5" ry="5" fill="#2f80ed" fill-opacity="0.5" />
             <text x="140" y="137" font-family="Arial" font-size="20" fill="#434d58">
-                Total PRs Authored: <tspan font-weight="bold">127</tspan>
+                Total PRs Authored: <tspan font-weight="bold">128</tspan>
             </text>
         </g>
     </a>
@@ -1360,7 +1360,7 @@
             <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.5s" fill="freeze" />
             <rect x="130" y="155" width="233" height="30" rx="5" ry="5" fill="#4c71f2" fill-opacity="0.5" />
             <text x="140" y="177" font-family="Arial" font-size="20" fill="#434d58">
-                Total PRs Reviewed: <tspan font-weight="bold">333</tspan>
+                Total PRs Reviewed: <tspan font-weight="bold">334</tspan>
             </text>
         </g>
     </a>
