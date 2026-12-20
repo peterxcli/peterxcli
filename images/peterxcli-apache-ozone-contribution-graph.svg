@@ -593,7 +593,7 @@
                 
                 
                 
-                C1075.8064516129032,524.9536178107606 1091.9354838709678,491.5584415584416 1100.0,491.5584415584416
+                C1075.8064516129032,524.9536178107606 1091.9354838709678,466.51205936920223 1100.0,466.51205936920223
             "
     />
     
@@ -885,7 +885,7 @@
                 
                 
                 
-                C1075.8064516129032,491.5584415584416 1091.9354838709678,499.90723562152135 1100.0,499.90723562152135
+                C1075.8064516129032,491.5584415584416 1091.9354838709678,474.860853432282 1100.0,474.860853432282
             "
     />
     
@@ -1111,7 +1111,7 @@
         
         
         
-        <circle cx="1100.0" cy="491.5584415584416" r="5" fill="#2f80ed" opacity="0">
+        <circle cx="1100.0" cy="466.51205936920223" r="5" fill="#2f80ed" opacity="0">
             <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="1.453125s" fill="freeze" />
         </circle>
     
@@ -1338,7 +1338,7 @@
         
         
         
-        <circle cx="1100.0" cy="499.90723562152135" r="5" fill="#4c71f2" opacity="0">
+        <circle cx="1100.0" cy="474.860853432282" r="5" fill="#4c71f2" opacity="0">
             <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="1.453125s" fill="freeze" />
         </circle>
     
@@ -1349,7 +1349,7 @@
             <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0s" fill="freeze" />
             <rect x="130" y="115" width="233" height="30" rx="5" ry="5" fill="#2f80ed" fill-opacity="0.5" />
             <text x="140" y="137" font-family="Arial" font-size="20" fill="#434d58">
-                Total PRs Authored: <tspan font-weight="bold">130</tspan>
+                Total PRs Authored: <tspan font-weight="bold">133</tspan>
             </text>
         </g>
     </a>
@@ -1360,7 +1360,7 @@
             <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.5s" fill="freeze" />
             <rect x="130" y="155" width="233" height="30" rx="5" ry="5" fill="#4c71f2" fill-opacity="0.5" />
             <text x="140" y="177" font-family="Arial" font-size="20" fill="#434d58">
-                Total PRs Reviewed: <tspan font-weight="bold">338</tspan>
+                Total PRs Reviewed: <tspan font-weight="bold">341</tspan>
             </text>
         </g>
     </a>
