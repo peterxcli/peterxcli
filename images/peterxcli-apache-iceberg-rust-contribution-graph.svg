@@ -95,7 +95,7 @@
         fill="none"
         stroke="#2f80ed"
         stroke-width="3"
-        class="animated-line"
+        class="animated-line" pathLength="2000"
         d=""
     />
     
@@ -104,7 +104,7 @@
         fill="none"
         stroke="#4c71f2"
         stroke-width="3"
-        class="animated-line"
+        class="animated-line" pathLength="2000"
         d=""
     />
     

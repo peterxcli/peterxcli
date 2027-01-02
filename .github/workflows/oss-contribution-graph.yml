@@ -52,6 +52,18 @@ jobs:
           output_dir: 'images'
           exclude_authored_from_reviewed: ${{ github.event.inputs.exclude_review || env.EXCLUDE_REVIEW }}
 
+      - name: Scale the line animation to each contribution curve
+        shell: python
+        run: |
+          from pathlib import Path
+
+          # One dash should span the entire path, even as the history grows.
+          line = 'class="animated-line"'
+          for graph in Path("images").glob("*-contribution-graph.svg"):
+              svg = graph.read_text()
+              if "stroke-dasharray: 2000;" in svg and "pathLength=" not in svg:
+                  graph.write_text(svg.replace(line, f'{line} pathLength="2000"'))
+
       - name: Commit and push updated image
         run: |
           git config --global user.name 'GitHub Action'
